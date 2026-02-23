@@ -9,6 +9,7 @@
 <body>
     <header><h1><%= title %></h1></header>
     <main>
+        <button class="add-message-button" onclick="location.href='/new'">+</button>
         <div class="message-grid">
             <% messages.forEach(message => { %>
                 <div class="message">
